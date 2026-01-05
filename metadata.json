@@ -1,0 +1,5 @@
+{
+  "name": "JobQuest - Pro Job Portal",
+  "description": "A clean and functional job portal web application featuring JWT authentication, role-based access control (Admin & Member), job management, and application tracking.",
+  "requestFramePermissions": []
+}
